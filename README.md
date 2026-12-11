@@ -3,7 +3,6 @@
 Projet de la matière « Analyse et restitution » (Sujet 2, proposé par Ikram Chourib).
 Soutenance le 15/03/2027.
 
-> README de cadrage (Séance 1, 10/11/2026). Les champs marqués **À COMPLÉTER** doivent être remplis par le binôme.
 
 ## 1. Problématique
 
