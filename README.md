@@ -1,6 +1,6 @@
 # Détection de toits sur images satellitaires : effet du prétraitement
 
-Projet de la matière « Analyse et restitution » (Sujet 2, proposé par Ikram Chourib).
+Projet de la matière « Analyse et restitution » (Sujet 2, proposé par Madame Chourib).
 Soutenance le 15/03/2027.
 
 
