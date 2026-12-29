@@ -1,0 +1,5 @@
+nom: clahe
+etapes:
+  - op: clahe
+    clip_limit: 2.0   # à explorer : 1 à 4
+    tile_grid: 8

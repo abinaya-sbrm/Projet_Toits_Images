@@ -1,0 +1,4 @@
+nom: gamma
+etapes:
+  - op: gamma
+    gamma: 0.8        # à explorer : 0.5 à 2 (< 1 éclaircit)

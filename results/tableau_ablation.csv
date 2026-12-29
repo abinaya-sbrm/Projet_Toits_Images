@@ -1,0 +1,4 @@
+experience,source,cible,ecart_source_cible,part_ecart_recuperee
+appariement_histogrammes,0.804,0.831,-0.027,1.046
+baseline,0.831,0.847,-0.016,-0.0
+clahe,0.785,0.859,-0.073,-0.724

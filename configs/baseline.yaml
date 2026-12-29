@@ -1,0 +1,3 @@
+# Référence : aucun prétraitement (YOLO fait seulement le redimensionnement à imgsz)
+nom: baseline
+etapes: []
