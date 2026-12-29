@@ -1,0 +1,3 @@
+nom: appariement_histogrammes
+etapes:
+  - op: appariement_histogrammes

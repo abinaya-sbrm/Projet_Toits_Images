@@ -25,3 +25,9 @@ venv/
 # Résultats lourds (les CSV restent versionnés)
 results/figures/*
 !results/figures/.gitkeep
+
+data_*/
+runs/
+*.pt
+resultats.zip
+.DS_Store

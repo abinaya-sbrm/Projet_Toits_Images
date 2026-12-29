@@ -1,0 +1,10 @@
+# Exemple de combinaison : chaque étape peut être désactivée avec « actif: false »
+nom: combinaison_reinhard_clahe
+etapes:
+  - op: reinhard
+  - op: clahe
+    clip_limit: 2.0
+    tile_grid: 8
+  - op: gamma
+    gamma: 0.8
+    actif: false
